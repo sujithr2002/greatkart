@@ -41,7 +41,8 @@ INSTALLED_APPS = [
 USER_APPS=[
     'category',
     'accounts',
-    'store'
+    'store',
+    'carts'
 ]
 INSTALLED_APPS+=USER_APPS
 
